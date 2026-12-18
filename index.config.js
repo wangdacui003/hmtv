@@ -24,7 +24,7 @@ module.exports = {
     },
     {
       "key": "nodejs_update_date",
-      "name": "✅ 更新 2026/12/10",
+      "name": "✅ 更新 2026/12/18",
       "type": 3,
       "api": "/spider/update_date/3",
       "searchable": 1,
@@ -299,8 +299,8 @@ module.exports = {
       "type": 3,
       "api": "/spider/guazi/3",
       "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "nodejs_youtube_video",
